@@ -1,0 +1,27 @@
+
+Prerequisites:
+
+ - a python interpreter
+ - [jstrings](https://github.com/drojaazu/jstrings)
+ - [sugoi-v4-ja-en-ctranslate2](https://huggingface.co/entai2965/sugoi-v4-ja-en-ctranslate2)
+
+Example usage:
+
+````
+# 1. extract the jap script
+$ jstrings  -l 2 -e shiftjis --cutoff 200  my_rom.bin  > my_rom_jap.txt
+# 2. manually remove non-text lines with a text editor
+$ kate my_rom_jap.txt
+# 3. generate a translation draft with sugoi
+$ jstringstxttranslate.py  my_rom_jap.txt   my_rom_eng.txt
+# 4. manually revise the translation
+$ kate  my_rom_eng.txt
+# 5. inject the translated text
+$ rominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin
+# check the logged errors, fix them if necessary, then test the patched rom
+````
+
+
+# Credits
+
+Even if not strictly required, if you publish a patch made with this tool, please include a link to this repository to give credits.
