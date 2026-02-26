@@ -4,6 +4,8 @@
 
 Generally, if [jstrings](https://github.com/drojaazu/jstrings) is able to extract the text, then yes. If jstrings can find the strings, it means the game uses standard Shift-JIS encoding and the text is uncompressed. This tool can then inject your translations back into those same offsets.
 
+See this [list of verified compatible games](https://github.com/eadmaster/ezrominject/wiki/Compatible-games)
+
 
 ## Why the translated text is getting truncated?
 
