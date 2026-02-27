@@ -1,4 +1,4 @@
-## Verified Compatible Games
+Some verified compatible games
 
 | Game Title | Platform | Notes |
 |------------|----------|-------|
