@@ -3,7 +3,7 @@
 | Game Title | Platform | Notes |
 |------------|----------|-------|
 | Basted | PCECD | |
-| Flame of Recca | GBA | |
+| Recca no Honoo - The Game (Flame of Recca) | GBA | |
 | Mirai Shounen Conan | PS2 | Ascii support |
 | Ginga Fukei Densetsu Sapphire | PCECD | |
 | Kaisoku Tenshi - The Rapid Angel | PS1 | |
