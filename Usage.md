@@ -11,7 +11,8 @@ Example usage:
 ````
 $ jstrings  -l 2 -e shiftjis --cutoff 200  my_rom.bin  > my_rom_jap.txt
 ````
-2. manually remove non-text lines with a text editor
+
+2. manually remove non-text lines with a text editor (patching them may cause crashes/glitches)
 ````
 $ kate my_rom_jap.txt
 ````
