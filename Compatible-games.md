@@ -2,15 +2,15 @@ Some verified compatible games
 
 | Game Title | Platform | Notes |
 |------------|----------|-------|
-| Basted | PCECD | |
+| Basted | PCECD | BIOS font hack compat. |
 | Recca no Honoo - The Game (Flame of Recca) | GBA | |
 | Mirai Shounen Conan | PS2 | Ascii support. |
 | Ginga Fukei Densetsu Sapphire | PCECD | |
 | Kaisoku Tenshi - The Rapid Angel | PS1 | [extracted script](https://github.com/eadmaster/ezrominject/blob/main/examples/Kaisoku%20Tenshi%20-%20The%20Rapid%20Angel%20PS1/Kaisoku%20Tenshi%20-%20The%20Rapid%20Angel%20(Japan)%20(Track%201)_jap.txt) |
 | Keroro Gunsou - Taiketsu! Gekisou Keronprix Daisakusen de Arimasu!! | GBA | [exctracted script](https://github.com/eadmaster/ezrominject/blob/main/examples/Kororo%20Gunsou%20GBA/Keroro%20Gunsou%20-%20Taiketsu!%20Gekisou%20Keronprix%20Daisakusen%20de%20Arimasu!!%20(Japan)_jap.txt) |
-| In Magical Adventure - Fray CD - Xak Gaiden | PCECD |
-| Namco Anthology 2 - Valkyrie no Bouken 2 | PS1 | 
-| PopfulMail | PCECD | Pause menu has gfx text? |
+| In Magical Adventure - Fray CD - Xak Gaiden | PCECD | BIOS font hack compat. |
+| Namco Anthology 2 - Valkyrie no Bouken 2 | PS1 | |
+| PopfulMail | PCECD | Pause menu has gfx text? | |
 | Rakugaki Showtime | PS1 | Main menu has gfx text. [Extracted script](https://github.com/eadmaster/ezrominject/blob/main/examples/Rakugaki%20Showtime%20PS1/Rakugaki%20Showtime%20(Japan)_jap.txt) |
 | Saiyuuki Kinkaku Ginkaku no Inbou | NDS | [Extracted script](https://github.com/eadmaster/ezrominject/blob/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20(Japan)_jap.txt) [Partially-revised translation](https://github.com/eadmaster/ezrominject/blob/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20(Japan)_chatgpt_eng.txt) |
 | Simple DS Series Vol. 18 - The Soukou Kihei Gun Ground | NDS | Ascii support. |
