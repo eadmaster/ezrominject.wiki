@@ -11,7 +11,7 @@ Some verified compatible games
 | In Magical Adventure - Fray CD - Xak Gaiden | PCECD | BIOS font hack compat. |
 | Namco Anthology 2 - Valkyrie no Bouken 2 | PS1 | |
 | PopfulMail | PCECD | Pause menu has gfx text? | |
-| Rakugaki Showtime | PS1 | Main menu has gfx text. [Extracted script](https://github.com/eadmaster/ezrominject/blob/main/examples/Rakugaki%20Showtime%20PS1/Rakugaki%20Showtime%20(Japan)_jap.txt) |
+| Rakugaki Showtime | PS1 | [Extracted script](https://github.com/eadmaster/ezrominject/blob/main/examples/Rakugaki%20Showtime%20PS1/Rakugaki%20Showtime%20(Japan)_jap.txt). The main menu is using a diff. font? |
 | Saiyuuki Kinkaku Ginkaku no Inbou | NDS | [Extracted script](https://github.com/eadmaster/ezrominject/blob/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20(Japan)_jap.txt) [Partially-revised translation](https://github.com/eadmaster/ezrominject/blob/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20(Japan)_chatgpt_eng.txt) |
 | Simple DS Series Vol. 18 - The Soukou Kihei Gun Ground | NDS | Ascii support. |
 | Star Hearts - Hoshi to Daichi no Shisha | WSC | [Extracted script](https://github.com/eadmaster/ezrominject/blob/main/examples/Star%20Hearts%20-%20Hoshi%20to%20Daichi%20no%20Shisha%20WSC/Star%20Hearts%20-%20Hoshi%20to%20Daichi%20no%20Shisha%20(Japan)_jap.txt) |
