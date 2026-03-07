@@ -35,8 +35,10 @@ $ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin  # default me
 6. check the logged errors, fix them if necessary, then test the patched rom
 
 
-> TIP
+> [!TIP]
 > To have more space, try `--ascii-mode` and `--ascii-bios-hack`, and check if they are supported.
+> See the [examples listed in this page](https://github.com/eadmaster/ezrominject/wiki/Compatible-games).
+
 
 
 # Credits
