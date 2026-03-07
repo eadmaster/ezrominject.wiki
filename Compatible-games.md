@@ -1,18 +1,20 @@
 Some verified compatible games
+
 | Game Title                                       | Platform | Halfwidth2fullwidth | Ascii Mode | Bios Hack |
 |--------------------------------------------------|----------|---------------------|------------|-----------|
 | Basted                                           | PCECD    | ✅                   | ❌          | ✅         |
 | Recca no Honoo - The Game (Flame of Recca)       | GBA      | ✅                   | ❌          | ❌         |
 | Mirai Shounen Conan                              | PS2      | ✅                   | ✅          | ❌         |
 | Ginga Fukei Densetsu Sapphire                    | PCECD    | ✅                   | ❌          | ❌         |
-| Kaisoku Tenshi - The Rapid Angel                 | PS1      | ✅                   | ❌          | ❌         |
-| Keroro Gunsou - Taiketsu! Gekisou Keronprix...   | GBA      | ✅                   | ❌          | ❌         |
-| In Magical Adventure - Fray CD - Xak Gaiden      | PCECD    | ✅                   | ❌          | ✅         |
-| Namco Anthology 2 - Valkyrie no Bouken 2         | PS1      | ✅                   | ❌          | ✅         |
+| [Kaisoku Tenshi - The Rapid Angel](https://github.com/eadmaster/ezrominject/tree/main/examples/Kaisoku%20Tenshi%20-%20The%20Rapid%20Angel%20PS1)                 | PS1      | ✅                   | ❌          | ❌         |
+| [Keroro Gunsou - Taiketsu! Gekisou Keronprix...](https://github.com/eadmaster/ezrominject/tree/main/examples/Kororo%20Gunsou%20GBA)   | GBA      | ✅                   | ❌          | ❌         |
+| [In Magical Adventure - Fray CD - Xak Gaiden](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD)      | PCECD    | ✅                   | ❌          | ✅         |
+| [Namco Anthology 2 - Valkyrie no Bouken 2](https://github.com/eadmaster/ezrominject/tree/main/examples/Valkyrie%20No%20Bouken%202%20PS1)         | PS1      | ✅                   | ❌          | ✅         |
 | PopfulMail                                       | PCECD    | ✅                   | ❌          | ❌         |
-| Rakugaki Showtime                                | PS1      | ✅                   | ❌          | ❌         |
-| Saiyuuki Kinkaku Ginkaku no Inbou                | NDS      | ✅                   | ❌          | ❌         |
-| Simple DS Series Vol. 18 - The Soukou Kihei...   | NDS      | ✅                   | ✅          | ❌         |
+| [Rakugaki Showtime](https://github.com/eadmaster/ezrominject/tree/main/examples/Rakugaki%20Showtime%20PS1)                                | PS1      | ✅                   | ❌          | ❌         |
+| [Saiyuuki Kinkaku Ginkaku no Inbou](https://github.com/eadmaster/ezrominject/tree/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS)                | NDS      | ✅                   | ❌          | ❌         |
+| [Simple DS Series Vol. 18 - The Soukou Kihei...](https://github.com/eadmaster/ezrominject/tree/main/examples/Simple%20DS%20Series%20Vol.%2018%20-%20The%20Soukou%20Kihei%20Gun%20Ground%20NDS)   | NDS      | ✅                   | ✅          | ❌         |
 | [Star Hearts - Hoshi to Daichi no Shisha](https://github.com/eadmaster/ezrominject/blob/main/examples/Star%20Hearts%20-%20Hoshi%20to%20Daichi%20no%20Shisha%20WSC/)          | WSC      | ✅                   | ❌          | ❌         |
-| Ueki no Housoku - Jingi Sakuretsu! (Law of Ueki) | GBA      | ✅                   | ❌          | ❌         |
+| [Ueki no Housoku - Jingi Sakuretsu! (Law of Ueki)](https://github.com/eadmaster/ezrominject/tree/main/examples/Law%20of%20Ueki%20GBA) | GBA      | ✅                   | ❌          | ❌         |
+
 
