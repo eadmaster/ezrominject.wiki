@@ -12,3 +12,8 @@ since you do not need to patch any text rendering routine, it is simply an "asse
 - [PS1 SCPH1001 BIOS hack](https://github.com/eadmaster/ezrominject/tree/main/ps1_bios_font_ascii_hack)
    - 16x15 tiles
    - The font starts @ 0x69D68   (corresponding to 889F=亜)
+
+Example in action:
+
+<img width="256" height="239" alt="demo" src="https://github.com/user-attachments/assets/172056ff-02f3-4f5e-beea-89dcf6f1641e" />
+
