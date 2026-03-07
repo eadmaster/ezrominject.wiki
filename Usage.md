@@ -29,11 +29,14 @@ $ kate  my_rom_eng.txt
 
 5. inject the translated text
 ````
-$ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin
+$ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin  # default method: Halfwidth2Fullwidth SJIS is the most compatible, but provides less space
 ````
 
 6. check the logged errors, fix them if necessary, then test the patched rom
 
+
+> TIP
+> To have more space, try `--ascii-mode` and `--ascii-bios-hack`, and check if they are supported.
 
 
 # Credits
