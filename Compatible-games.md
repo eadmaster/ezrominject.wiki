@@ -1,6 +1,6 @@
 Some verified compatible games
 
-| Game Title                                       | Platform | Halfwidth2fullwidth | Ascii Mode | Bios Hack |
+| Game Title                                       | Platform | Halfwidth2Fullwidth SJIS | ASCII Mode | BIOS Hack |
 |--------------------------------------------------|----------|---------------------|------------|-----------|
 | Basted                                           | PCECD    | ✅                   | ❌          | ✅         |
 | Recca no Honoo - The Game (Flame of Recca)       | GBA      | ✅                   | ❌          | ❌         |
