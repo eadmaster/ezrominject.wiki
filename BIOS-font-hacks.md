@@ -4,7 +4,7 @@ These are hacked BIOS with a [8x16 latin font](https://github.com/dshadoff/SYSCA
 It allows to store 2x ASCII chars using a valid 16bit Sjis encoding.
 
 It is easier to use than [SYSCARD_Translatefont](https://github.com/dshadoff/SYSCARD_Translatefont),
-since you do not need to patch any text rendering routine, it is simply an "asset hack":
+since you do not need to patch any text rendering routine, you only have to encode the text corectly ([table file](https://github.com/eadmaster/ezrominject/blob/main/pcecd_bios_font_ascii_hack/syscard3_patched.tbl)).
 
  - [PCECD syscard 3 BIOS hack](https://github.com/eadmaster/ezrominject/tree/main/pcecd_bios_font_ascii_hack)
    - 16x16 tiles
