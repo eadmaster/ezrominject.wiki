@@ -1,5 +1,4 @@
-
-Prerequisites:
+Requisites:
 
  - a python interpreter
  - [jstrings](https://github.com/drojaazu/jstrings)
@@ -22,7 +21,7 @@ $ kate my_rom_jap.txt
 $ python jstringstxttranslate.py  my_rom_jap.txt   my_rom_eng.txt
 ````
 
-4. manually revise the translation
+4. manually revise the translation with a text editor.
 ````
 $ kate  my_rom_eng.txt
 ````
@@ -37,7 +36,7 @@ $ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin
 
 > [!TIP]
 > The default injection method Halfwidth2Fullwidth SJIS is the most compatible, but provides less space for text (1x SJIS char -> 1x ASCII char).
-> To have more space, try `--ascii-mode` and `--ascii-bios-hack`, and check if they are supported.
+> To have more space, try `--ascii-mode` and `--ascii-bios-hack`, and check if they work correctly ingame.
 > See the [examples listed in this page](https://github.com/eadmaster/ezrominject/wiki/Compatible-games).
 
 
