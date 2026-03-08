@@ -1,3 +1,5 @@
+Ezrominject is meant to be [used from the commandline](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line).
+
 Requisites:
 
  - a python interpreter
