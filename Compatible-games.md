@@ -7,6 +7,7 @@ Some verified compatible games
 | Mirai Shounen Conan                              | PS2      | ✅                   | ✅          | ❌         |
 | Ginga Fukei Densetsu Sapphire                    | PCECD    | ✅                   | ❌          | ❌         |
 | [Kaisoku Tenshi - The Rapid Angel](https://github.com/eadmaster/ezrominject/tree/main/examples/Kaisoku%20Tenshi%20-%20The%20Rapid%20Angel%20PS1)                 | PS1      | ✅                   | ❌          | ❌         |
+| Kenka Banchou                               | PS2      | ✅                   | ✅          | ❌         |
 | [Keroro Gunsou - Taiketsu! Gekisou Keronprix...](https://github.com/eadmaster/ezrominject/tree/main/examples/Kororo%20Gunsou%20GBA)   | GBA      | ✅                   | ❌          | ❌         |
 | [In Magical Adventure - Fray CD - Xak Gaiden](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD)      | PCECD    | ✅                   | ❌          | ✅         |
 | [Namco Anthology 2 - Valkyrie no Bouken 2](https://github.com/eadmaster/ezrominject/tree/main/examples/Valkyrie%20No%20Bouken%202%20PS1)         | PS1      | ✅                   | ❌          | ✅         |
