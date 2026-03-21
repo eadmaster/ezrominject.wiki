@@ -44,4 +44,4 @@ $ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin
 
 # Credits
 
-Even if not strictly required, if you publish a patch made with this tool, please include a link to this repository to give credits.
+If you publish a patch made with this tool, please include a link to this repository to give credits.
