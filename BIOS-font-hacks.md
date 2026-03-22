@@ -7,11 +7,13 @@ It is easier to use than [SYSCARD_Translatefont](https://github.com/dshadoff/SYS
 since you do not need to patch any text rendering routine, you only have to encode the text corectly ([table file](https://github.com/eadmaster/ezrominject/blob/main/pcecd_bios_font_ascii_hack/syscard3_patched.tbl)).
 
  - [PCECD syscard 3 BIOS hack](https://github.com/eadmaster/ezrominject/tree/main/pcecd_bios_font_ascii_hack)
-   - 16x16 tiles
-   - The font starts @ 0x1389e (corresponding to 889F=亜)
+   - 16x16 tile set
+      - starts @ 0x1389e (corresponding to 889F=亜)
+   - 12x12 tile set
+      - starts @ 0x31FDA (corresponding to 889F=亜)
 - [PS1 SCPH1001 BIOS hack](https://github.com/eadmaster/ezrominject/tree/main/ps1_bios_font_ascii_hack)
    - 16x15 tiles
-   - The font starts @ 0x69D68   (corresponding to 889F=亜)
+   - starts @ 0x69D68   (corresponding to 889F=亜)
 
 Example in action:
 
