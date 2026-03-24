@@ -1,6 +1,6 @@
 Some verified compatible games
 
-| Game Title                                       | Platform | Halfwidth2Fullwidth SJIS | ASCII Mode | BIOS Font Hack |
+| Game Title                                       | Platform | Halfwidth2Fullwidth SJIS | ASCII Mode | [BIOS Font Hack](https://github.com/eadmaster/ezrominject/wiki/BIOS-font-hacks) |
 |--------------------------------------------------|----------|---------------------|------------|-----------|
 | [Basted](https://github.com/eadmaster/ezrominject/tree/main/examples/Basted%20PCECD)                                           | PCECD    | ✅                   | ❌          | ✅         |
 | [Recca no Honoo - The Game (Flame of Recca)](https://github.com/eadmaster/ezrominject/tree/main/examples/Flame%20of%20Recca%20GBA)       | GBA      | ✅                   | ❌          | ❌         |
