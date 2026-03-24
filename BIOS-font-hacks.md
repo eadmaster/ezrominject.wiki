@@ -27,6 +27,6 @@ Example in action:
 
 [In Magical Adventure - Fray CD - Xak Gaiden (PCECD)](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD)
 
-
+<img width="1385" height="956" alt="potion" src="https://github.com/user-attachments/assets/8f76b415-f8a1-4e2b-9b52-9f00d8e7f760" />
 
 [Namco Anthology 2 - Valkyrie No Bouken 2 (PS1)](https://github.com/eadmaster/ezrominject/tree/main/examples/Valkyrie%20No%20Bouken%202%20PS1)
