@@ -11,7 +11,7 @@ since you do not need to patch any text rendering routine, you only have to enco
       - starts @ 0x1389e (corresponding to 889F=亜)
    - 12x12 tile set
       - starts @ 0x31FDA (corresponding to 889F=亜)
-   - compatible emulators: [Mesen2](https://github.com/SourMesen/Mesen2) (menu "Settings->Emulation->Firmwares->Super CD-ROM²") <!--, [Retroarch Beetle PCE Fast Core](https://docs.libretro.com/library/beetle_pce_fast/) (replace `system/syscard3.pce`) -->
+   - compatible emulators: [Mesen2](https://github.com/SourMesen/Mesen2) (menu "Settings->Emulation->Firmwares->Super CD-ROM²"), [Retroarch Beetle PCE Fast Core](https://docs.libretro.com/library/beetle_pce_fast/) (replace `system/syscard3.pce`)
 - [PS1 SCPH1001 BIOS hack](https://github.com/eadmaster/ezrominject/blob/main/ps1_bios_font_ascii_hack/SCPH1001_patched.xdelta)
    - 16x15 tiles
    - starts @ 0x69D68  (corresponding to 889F=亜)
