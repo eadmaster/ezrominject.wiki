@@ -1,11 +1,11 @@
-Some verified compatible games
+Some verified compatible games:
 
 | Game Title                                       | Platform | Halfwidth2Fullwidth SJIS | ASCII Mode | [BIOS Font Hack](https://github.com/eadmaster/ezrominject/wiki/BIOS-font-hacks) |
 |--------------------------------------------------|----------|---------------------|------------|-----------|
 | [Basted](https://github.com/eadmaster/ezrominject/tree/main/examples/Basted%20PCECD)                                           | PCECD    | ✅                   | ❌          | ✅         |
 | [Recca no Honoo - The Game (Flame of Recca)](https://github.com/eadmaster/ezrominject/tree/main/examples/Flame%20of%20Recca%20GBA)       | GBA      | ✅                   | ❌          | ❌         |
 | Mirai Shounen Conan                              | PS2      | ✅                   | ✅          | ❌         |
-| Ginga Fukei Densetsu Sapphire                    | PCECD    | ✅                   | ❌          | ❌         |
+| Ginga Fukei Densetsu Sapphire                    | PCECD    | ✅                   | ❌          | ✅         |
 | [Kaisoku Tenshi - The Rapid Angel](https://github.com/eadmaster/ezrominject/tree/main/examples/Kaisoku%20Tenshi%20-%20The%20Rapid%20Angel%20PS1)                 | PS1      | ✅                   | ❌          | ❌         |
 | Kenka Banchou                               | PS2      | ✅                   | ✅          | ❌         |
 | [Keroro Gunsou - Taiketsu! Gekisou Keronprix...](https://github.com/eadmaster/ezrominject/tree/main/examples/Kororo%20Gunsou%20GBA)   | GBA      | ✅                   | ❌          | ❌         |
@@ -16,6 +16,7 @@ Some verified compatible games
 | [Saiyuuki Kinkaku Ginkaku no Inbou](https://github.com/eadmaster/ezrominject/tree/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS)                | NDS      | ✅                   | ❌          | ❌         |
 | [Simple DS Series Vol. 18 - The Soukou Kihei...](https://github.com/eadmaster/ezrominject/tree/main/examples/Simple%20DS%20Series%20Vol.%2018%20-%20The%20Soukou%20Kihei%20Gun%20Ground%20NDS)   | NDS      | ✅                   | ✅          | ❌         |
 | [Star Hearts - Hoshi to Daichi no Shisha](https://github.com/eadmaster/ezrominject/blob/main/examples/Star%20Hearts%20-%20Hoshi%20to%20Daichi%20no%20Shisha%20WSC/)          | WSC      | ✅                   | ❌          | ❌         |
+| Tokimeki Memorial                             | PCECD    | ✅                   | ❌          | ✅         |
 | [Ueki no Housoku - Jingi Sakuretsu! (Law of Ueki)](https://github.com/eadmaster/ezrominject/tree/main/examples/Law%20of%20Ueki%20GBA) | GBA      | ✅                   | ✅           | ❌         |
 
 
