@@ -5,8 +5,7 @@ Some verified compatible games:
 | [Basted](https://github.com/eadmaster/ezrominject/tree/main/examples/Basted%20PCECD)                                           | PCECD    | ✅                   | ❌          | ✅         |
 | [Recca no Honoo - The Game (Flame of Recca)](https://github.com/eadmaster/ezrominject/tree/main/examples/Flame%20of%20Recca%20GBA)       | GBA      | ✅                   | ❌          | ❌         |
 | Mirai Shounen Conan                              | PS2      | ✅                   | ✅          | ❌         |
-| Ginga Fukei Densetsu Sapphire                    | PCECD    | ✅                   | ❌          | ✅         |
-| [Kaisoku Tenshi - The Rapid Angel](https://github.com/eadmaster/ezrominject/tree/main/examples/Kaisoku%20Tenshi%20-%20The%20Rapid%20Angel%20PS1)                 | PS1      | ✅                   | ❌          | ❌         |
+| [Kaisoku Tenshi - The Rapid Angel](https://github.com/eadmaster/ezrominject/tree/main/examples/Kaisoku%20Tenshi%20-%20The%20Rapid%20Angel%20PS1)                 | PS1      | ✅                   | ❌          | ✅ (dialogues only)  |
 | Kenka Banchou                               | PS2      | ✅                   | ✅          | ❌         |
 | [Keroro Gunsou - Taiketsu! Gekisou Keronprix...](https://github.com/eadmaster/ezrominject/tree/main/examples/Kororo%20Gunsou%20GBA)   | GBA      | ✅                   | ❌          | ❌         |
 | [In Magical Adventure - Fray CD - Xak Gaiden](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD)      | PCECD    | ✅                   | ❌          | ✅         |
