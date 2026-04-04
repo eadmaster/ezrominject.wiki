@@ -33,7 +33,7 @@ $ kate  my_rom_eng.txt
 $ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin
 ````
 
-6. Check the logged errors, fix them if necessary, then test the patched rom. Go back to point 4 for more corrections.
+6. Check the logged errors, fix them if necessary, then test the patched ROM.
 
 
 > [!TIP]
