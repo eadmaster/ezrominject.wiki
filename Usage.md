@@ -8,32 +8,32 @@ Requisites:
 
 Example usage:
 
-1. extract the jap script
+1. Extract the Japanese script:
 ````
 $ jstrings  -l 2 -e shiftjis --cutoff 200  my_rom.bin  > my_rom_jap.txt
 ````
 
-2. manually remove non-text lines with a text editor (patching them may cause crashes/glitches)
+2. Manually remove all non-text lines with a text editor (patching them may cause crashes/glitches):
 ````
 $ kate my_rom_jap.txt
 ````
 
-3. generate a translation draft with sugoi
+3. Generate a placeholder/draft translation  with Sugoi:
 ````
 $ python jstringstxttranslate.py  my_rom_jap.txt   my_rom_eng.txt
 ````
 
-4. manually revise the translation with a text editor.
+4. Manually revise the translation with a text editor:
 ````
 $ kate  my_rom_eng.txt
 ````
 
-5. inject the translated text
+5. Inject the translated text:
 ````
 $ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin
 ````
 
-6. check the logged errors, fix them if necessary, then test the patched rom
+6. Check the logged errors, fix them if necessary, then test the patched rom. Go back to point 4 for more corrections.
 
 
 > [!TIP]
