@@ -13,7 +13,7 @@ This tool performs **in-place** injection. Because it does not rewrite pointers,
 
 To avoid this:
 
- - Try Ascii or BIOS hack injection methods
+ - Try the ASCII or BIOS hack injection methods. If supported they almost double the space available.
  - Keep translations equal to or shorter than the original length. Use abbreviations where necessary.
 
 If you need longer text or automatic pointer adjustment, you will need a different tool:
