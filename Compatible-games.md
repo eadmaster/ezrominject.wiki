@@ -14,7 +14,8 @@ Some verified compatible games:
 | [Rakugaki Showtime](https://github.com/eadmaster/ezrominject/tree/main/examples/Rakugaki%20Showtime%20PS1)                                | PS1      | ✅                   | ❌          | ❌         |
 | [Saiyuuki Kinkaku Ginkaku no Inbou](https://github.com/eadmaster/ezrominject/tree/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS)                | NDS      | ✅                   | ❌          | ❌         |
 | [Simple DS Series Vol. 18 - The Soukou Kihei...](https://github.com/eadmaster/ezrominject/tree/main/examples/Simple%20DS%20Series%20Vol.%2018%20-%20The%20Soukou%20Kihei%20Gun%20Ground%20NDS)   | NDS      | ✅                   | ✅          | ❌         |
-| [Star Hearts - Hoshi to Daichi no Shisha](https://github.com/eadmaster/ezrominject/blob/main/examples/Star%20Hearts%20-%20Hoshi%20to%20Daichi%20no%20Shisha%20WSC/)          | WSC      | ✅                   | ❌          | ❌         |
+| [Star Hearts - Hoshi to Daichi no Shisha](https://github.com/eadmaster/ezrominject/tree/main/examples/Star%20Hearts%20-%20Hoshi%20to%20Daichi%20no%20Shisha%20WSC)          | WSC      | ✅                   | ❌          | ❌         |
+| [Densetsu no Starfy 4](https://github.com/eadmaster/ezrominject/tree/main/examples/Stafy%204%20NDS)          | NDS      | ✅                   | ❌          | ✅ (internal font hack)      |
 | Tokimeki Memorial                             | PCECD    | ✅                   | ❌          | ✅         |
 | [Ueki no Housoku - Jingi Sakuretsu! (Law of Ueki)](https://github.com/eadmaster/ezrominject/tree/main/examples/Law%20of%20Ueki%20GBA) | GBA      | ✅                   | ✅           | ❌         |
 
