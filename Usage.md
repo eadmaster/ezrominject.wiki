@@ -42,6 +42,10 @@ $ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin
 > See the [examples listed in this page](https://github.com/eadmaster/ezrominject/wiki/Compatible-games).
 
 
+> [!TIP]
+> If the ROM is a disk image dump, it is a good idea to strip all ECC data with [this tool](https://github.com/eadmaster/ezrominject/tree/main/bchunk-bin2iso), to avoid broken strings and compatibility issues.
+
+
 # Credits
 
 If you publish a patch made with this tool, please include a link to this repository to give credits.
