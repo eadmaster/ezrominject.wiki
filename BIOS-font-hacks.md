@@ -1,10 +1,10 @@
 
 These are hacked BIOS with a [8x16 latin font](https://github.com/dshadoff/SYSCARD_Translatefont/blob/master/font8x16.bin) stored inside 16x16 SJIS Kanji tiles.
 
-It allows to store 2x ASCII chars using a valid 16bit Sjis encoding.
+It allows to store 2x ASCII chars using a valid 16bit SJIS encoding.
 
 It is easier to use than [SYSCARD_Translatefont](https://github.com/dshadoff/SYSCARD_Translatefont),
-since you do not need to patch any text rendering routine, you only have to encode the text corectly ([table file](https://github.com/eadmaster/ezrominject/blob/main/pcecd_bios_font_ascii_hack/syscard3_patched.tbl)).
+since you do not need to patch any text rendering routine, you only have to encode the text correctly ([table file](https://github.com/eadmaster/ezrominject/blob/main/pcecd_bios_font_ascii_hack/syscard3_patched.tbl)).
 
  - [PCECD syscard 3 BIOS hack](https://github.com/eadmaster/ezrominject/blob/main/pcecd_bios_font_ascii_hack/syscard3_patched.bin.xdelta)
    - 16x16 tile set
