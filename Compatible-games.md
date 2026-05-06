@@ -12,7 +12,9 @@ Some verified compatible games:
 | [Namco Anthology 2 - Valkyrie no Bouken 2](https://github.com/eadmaster/ezrominject/tree/main/examples/Valkyrie%20No%20Bouken%202%20PS1)         | PS1      | ✅                   | ❌          | ✅         |
 | [Popful Mail](https://github.com/eadmaster/ezrominject/tree/main/examples/Popful%20Mail%20PCECD)  | PCECD    | ✅                   | ❌          | ✅        |
 | [Rakugaki Showtime](https://github.com/eadmaster/ezrominject/tree/main/examples/Rakugaki%20Showtime%20PS1)                                | PS1      | ✅                   | ❌          | ❌         |
+| Renny Blaster | PCECD | ✅                   | ❌          | ✅         | 
 | [Saiyuuki Kinkaku Ginkaku no Inbou](https://github.com/eadmaster/ezrominject/tree/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS)                | NDS      | ✅                   | ❌          | ❌         |
+| Shake Kids | PS1  | ✅                   | ❌          | ❌         |
 | [Simple DS Series Vol. 18 - The Soukou Kihei Gun Ground](https://github.com/eadmaster/ezrominject/tree/main/examples/Soukou%20Kihei%20Gun%20Ground%20NDS)   | NDS      | ✅                   | ✅          | ❌         |
 | [Star Hearts - Hoshi to Daichi no Shisha](https://github.com/eadmaster/ezrominject/tree/main/examples/Star%20Hearts%20WSC)          | WSC      | ✅                   | ❌          | ❌         |
 | [Densetsu no Starfy 4](https://github.com/eadmaster/ezrominject/tree/main/examples/Stafy%204%20NDS)          | NDS      | ✅                   | ❌          | ✅ (internal font hack)      |
