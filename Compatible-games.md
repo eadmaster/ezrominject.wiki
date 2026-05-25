@@ -3,6 +3,7 @@ Some verified compatible games:
 | Game Title                                       | Platform | Halfwidth2Fullwidth SJIS | ASCII Mode | [BIOS Font Hack](https://github.com/eadmaster/ezrominject/wiki/BIOS-font-hacks) |
 |--------------------------------------------------|----------|---------------------|------------|-----------|
 | [Basted](https://github.com/eadmaster/ezrominject/tree/main/examples/Basted%20PCECD)                                           | PCECD    | ✅                   | ❌          | ✅         |
+| Gantz - The Game    | PS2      | ✅                   | ✅          | ❌         |
 | [Recca no Honoo - The Game (Flame of Recca)](https://github.com/eadmaster/ezrominject/tree/main/examples/Flame%20of%20Recca%20GBA)       | GBA      | ✅                   | ❌          | ❌         |
 | Mirai Shounen Conan                              | PS2      | ✅                   | ✅          | ❌         |
 | [Kaisoku Tenshi - The Rapid Angel](https://github.com/eadmaster/ezrominject/tree/main/examples/Rapid%20Angel%20PS1)                 | PS1      | ✅                   | ❌          | ✅ (dialogues only)  |
