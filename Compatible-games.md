@@ -3,7 +3,6 @@ Some verified compatible games:
 | Game Title                                       | Platform | Halfwidth2Fullwidth SJIS | ASCII Mode | [BIOS Font Hack](https://github.com/eadmaster/ezrominject/wiki/BIOS-font-hacks) |
 |--------------------------------------------------|----------|---------------------|------------|-----------|
 | [Basted](https://github.com/eadmaster/ezrominject/tree/main/examples/Basted%20PCECD)                                           | PCECD    | ✅                   | ❌          | ✅         |
-| Gantz - The Game    | PS2      | ✅                   | ✅          | ❌         |
 | [Recca no Honoo - The Game (Flame of Recca)](https://github.com/eadmaster/ezrominject/tree/main/examples/Flame%20of%20Recca%20GBA)       | GBA      | ✅                   | ❌          | ❌         |
 | Mirai Shounen Conan                              | PS2      | ✅                   | ✅          | ❌         |
 | [Kaisoku Tenshi - The Rapid Angel](https://github.com/eadmaster/ezrominject/tree/main/examples/Rapid%20Angel%20PS1)                 | PS1      | ✅                   | ❌          | ✅ (dialogues only)  |
@@ -13,6 +12,7 @@ Some verified compatible games:
 | [Namco Anthology 2 - Valkyrie no Bouken 2](https://github.com/eadmaster/ezrominject/tree/main/examples/Valkyrie%20No%20Bouken%202%20PS1)         | PS1      | ✅                   | ❌          | ✅         |
 | [Popful Mail](https://github.com/eadmaster/ezrominject/tree/main/examples/Popful%20Mail%20PCECD)  | PCECD    | ✅                   | ❌          | ✅        |
 | [Rakugaki Showtime](https://github.com/eadmaster/ezrominject/tree/main/examples/Rakugaki%20Showtime%20PS1)                                | PS1      | ✅                   | ❌          | ❌         |
+| Real Robot Regiment    | PS2      | ✅ (uppercase letters only)                  | ❌          | ❌         |
 | Renny Blaster | PCECD | ✅                   | ❌          | ✅         | 
 | [Saiyuuki Kinkaku Ginkaku no Inbou](https://github.com/eadmaster/ezrominject/tree/main/examples/Saiyuuki%20Kinkaku%20Ginkaku%20no%20Inbou%20NDS)                | NDS      | ✅                   | ❌          | ❌         |
 | Shake Kids | PS1  | ✅                   | ❌          | ❌         |
