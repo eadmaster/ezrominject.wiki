@@ -39,7 +39,7 @@ $ python ezrominject.py my_rom_jap.txt  my_rom_eng.txt  my_rom.bin
 > [!TIP]
 > The default injection method Halfwidth2Fullwidth SJIS is the most compatible, but provides less space for text (1x SJIS char -> 1x ASCII char).
 > To have more space, try `--ascii-mode` and `--ascii-bios-hack`, and check if they work correctly ingame.
-> If they are not, try to find the internal font file, and patch it for `--ascii-bios-hack` with a [script like this](https://github.com/eadmaster/ezrominject/blob/main/ps1_bios_font_ascii_hack/patch_kanji2latin_letters_only.py).
+> If they are not, try to find the internal font file, and patch it with the bigrams for `--ascii-bios-hack` with a [script like this](https://github.com/eadmaster/ezrominject/blob/main/ps1_bios_font_ascii_hack/patch_kanji2latin_letters_only.py).
 
 
 > [!TIP]
