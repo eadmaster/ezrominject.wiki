@@ -12,10 +12,10 @@ since you do not need to patch any text rendering routine, you only have to enco
    - 12x12 tile set
       - starts @ 0x31FDA (corresponding to 889F=亜)
    - compatible emulators: [Mesen2](https://github.com/SourMesen/Mesen2) (menu "Settings->Emulation->Firmwares->Super CD-ROM²"), Mednafen,  [Retroarch Beetle PCE Fast Core](https://docs.libretro.com/library/beetle_pce_fast/) (replace `system/syscard3.pce`)
-- [PS1 SCPH1001 BIOS hack](https://github.com/eadmaster/ezrominject/blob/main/ps1_bios_font_ascii_hack/SCPH1001_patched.xdelta)
+- [PS1 SCPH5500 BIOS hack](https://github.com/eadmaster/ezrominject/blob/main/ps1_bios_font_ascii_hack/scph5500_patched.xdelta)
    - 16x15 tiles
    - starts @ 0x69D68  (corresponding to 889F=亜)
-   - compatible emulators: Duckstation (menu "Settings->Game Properties->BIOS->NTSC-J (Japan)")
+   - compatible emulators: Duckstation (menu "Settings->Game Properties->BIOS->NTSC-J (Japan)"), Mednafen, [PCSX ReARMed](https://docs.libretro.com/library/pcsx_rearmed/) (replace `system/scph5500.bin`)
 
 Examples in action:
 
