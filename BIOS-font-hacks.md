@@ -37,6 +37,7 @@ Patched:
 
 Compatible emulators: 
  - Duckstation (menu "Settings->Game Properties->BIOS->NTSC-J (Japan)")
+ - Mednafen (replace `firmware/scph5500.bin`)
  - [Retroarch PCSX ReARMed core](https://docs.libretro.com/library/pcsx_rearmed/) (replace `system/scph5500.bin`)
 
 Examples in action:
