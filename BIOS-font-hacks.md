@@ -23,8 +23,10 @@ Compatible emulators:
  - Mednafen (replace `firmware/syscard3.pce`)
  - [Retroarch Beetle PCE core](https://docs.libretro.com/library/beetle_pce_fast/) (replace `system/syscard3.pce`)
 
-Compatible flashcarts:
- - [Turbo EverDrive PRO](https://krikzz.com/our-products/cartridges/turbo-everdrive-pro.html) (place the patched BIOS file in the CD image folder).
+Compatible flashcarts/hardware:
+ - [Turbo EverDrive PRO](https://krikzz.com/our-products/cartridges/turbo-everdrive-pro.html) (place the patched BIOS file in the CD image folder. Make sure the data track is MODE1/2352).
+ - [MiSTer FPGA PCE core](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer) (copy as `cd_bios.rom` inside the game image's folder. Make sure the data track is MODE1/2352)
+
 
 ## PS1 SCPH5500 BIOS hack
 
@@ -39,6 +41,10 @@ Compatible emulators:
  - Duckstation (menu "Settings->Game Properties->BIOS->NTSC-J (Japan)")
  - Mednafen (replace `firmware/scph5500.bin`)
  - [Retroarch PCSX ReARMed core](https://docs.libretro.com/library/pcsx_rearmed/) (replace `system/scph5500.bin`)
+
+Compatible flashcarts/hardware:
+ - [POPStarter on PlayStation 2](https://www.psx-place.com/threads/popstarter.19139/) (copy to `mass:/POPS/<GAME_NAME>/BIOS.BIN`.)
+ - [MiSTer FPGA PSX core](https://github.com/MiSTer-devel/PSX_MiSTer) (copy as `cd_bios.rom` inside the game image's folder.  Make sure the data track is MODE1/2352.)
 
 Examples in action:
 
