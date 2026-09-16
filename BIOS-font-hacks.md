@@ -25,7 +25,8 @@ Compatible emulators:
 
 Compatible flashcarts/hardware:
  - [Turbo EverDrive PRO](https://krikzz.com/our-products/cartridges/turbo-everdrive-pro.html) (place the patched BIOS file in the CD image folder. Make sure the data track is MODE1/2352).
-
+ - [Turbo EverDrive](https://krikzz.com/our-products/cartridges/turbo-everdrive-v2.html) + burned disc (use [TEOS](https://github.com/jbrandwood/teos) to load the BIOS. [Burned discs are less reliable than flash storage](https://www.reddit.com/r/TurboGrafx/comments/5qtrpq/my_pc_engine_duo_r_is_really_picky_with_burned_cd/))
+ - [MiSTer FPGA PCE core](https://github.com/MiSTer-devel/TurboGrafx16_MiSTer) (copy as `cd_bios.rom` inside the CD image's folder.  Make sure the data track is MODE1/2352)
 
 ## PS1 SCPH5500 BIOS hack
 
@@ -43,7 +44,7 @@ Compatible emulators:
 
 Compatible flashcarts/hardware:
  - [POPStarter on PlayStation 2](https://www.psx-place.com/threads/popstarter.19139/) (copy to `mass:/POPS/<GAME_NAME>/BIOS.BIN`.)
- - [MiSTer FPGA PSX core](https://github.com/MiSTer-devel/PSX_MiSTer) (copy as `cd_bios.rom` inside the game image's folder.  Make sure the data track is MODE1/2352.)
+ - [MiSTer FPGA PSX core](https://github.com/MiSTer-devel/PSX_MiSTer) (copy as `cd_bios.rom` inside the CD image's folder.  Make sure the data track is MODE1/2352.)
 
 Examples in action:
 
