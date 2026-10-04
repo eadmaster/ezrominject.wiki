@@ -40,7 +40,7 @@ Patched:
 Compatible emulators: 
  - Duckstation (menu "Settings->Game Properties->BIOS->NTSC-J (Japan)")
  - Mednafen (replace `firmware/scph5500.bin`)
- - [Retroarch PCSX ReARMed core](https://docs.libretro.com/library/pcsx_rearmed/) (replace `system/scph5500.bin`)
+ - [Retroarch PCSX ReARMed core](https://docs.libretro.com/library/pcsx_rearmed/) (replace `system/scph5500.bin`. Old core builds will give precedence to `system/psxonpsp660.bin` instead).
 
 Compatible flashcarts/hardware:
  - [POPStarter on PlayStation 2](https://www.psx-place.com/threads/popstarter.19139/) (copy to `mass:/POPS/<GAME_NAME>/BIOS.BIN`.)
